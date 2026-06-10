@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="40" fill="#0a0f1e"/>
+  <circle cx="256" cy="256" r="220" fill="#1a2540" stroke="#c9a84c" stroke-width="4"/>
+  <text x="256" y="310" text-anchor="middle" font-size="180" font-family="Arial">🕌</text>
+  <text x="256" y="460" text-anchor="middle" font-size="60" fill="#c9a84c" font-family="Tahoma" font-weight="bold">بانگەواز</text>
+</svg>
